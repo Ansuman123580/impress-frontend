@@ -1,0 +1,216 @@
+/* General Layout and Container */
+.cart {
+    margin: 100px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+.cart hr {
+    height: 1px;
+    background-color: #ddd;
+    border: none;
+    margin: 20px 0;
+}
+
+/* Cart Items Display */
+.cart-items-title {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr 1fr 1fr 0.5fr;
+    align-items: center;
+    color: #666;
+    font-size: max(1vw, 14px);
+    font-weight: 600;
+    padding: 10px 0;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.cart-items-item {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr 1fr 1fr 0.5fr;
+    align-items: center;
+    margin: 20px 0;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 16px;
+}
+
+.cart-items-item img {
+    width: 60px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cart-items-item div {
+    max-width: 50px;
+    text-align: center;
+    border: 1px solid #eee;
+    padding: 10px;
+    border-radius: 6px;
+    background-color: #fff;
+    font-size: 14px;
+}
+
+.cart-items-remove-icon {
+    cursor: pointer;
+    color: #e74c3c;
+    font-size: 20px;
+    text-align: center;
+    transition: color 0.3s;
+}
+
+.cart-items-remove-icon:hover {
+    color: #c0392b;
+}
+
+/* Bottom Section */
+.cart-bottom {
+    margin-top: 80px;
+    display: flex;
+    justify-content: space-between;
+    gap: max(12vw, 40px);
+}
+
+/* Cart Totals */
+.cart-total {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.cart-total h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.cart-total-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #666;
+    padding: 8px 0;
+}
+
+.cart-total hr {
+    margin: 10px 0;
+    background-color: #eee;
+}
+
+.cart-total .cart-total-details.total-price {
+    font-weight: 700;
+    font-size: 1.2em;
+    color: #333;
+}
+
+.cart-total button {
+    border: none;
+    color: white;
+    background-color: #3498db;
+    width: 100%;
+    padding: 15px 0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.cart-total button:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+}
+
+/* Promocode Section */
+.cart-promocode {
+    flex: 1;
+}
+
+.cart-promocode p {
+    color: #666;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.cart-promocode-input {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.cart-promocode-input input {
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 12px 15px;
+    flex-grow: 1;
+    font-size: 14px;
+}
+
+.cart-promocode-input button {
+    width: max(10vw, 150px);
+    padding: 12px 15px;
+    background-color: #2ecc71;
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.cart-promocode-input button:hover {
+    background-color: #27ae60;
+}
+
+/* Media Queries for Responsiveness */
+@media(max-width: 750px) {
+    .cart-bottom {
+        flex-direction: column-reverse;
+    }
+
+    .cart-promocode {
+        justify-content: start;
+        margin-bottom: 30px;
+    }
+
+    .cart-items-title {
+        font-size: 12px;
+        padding: 5px 0;
+        grid-template-columns: 1fr 1.5fr 1fr 1fr 1fr 0.5fr;
+    }
+    
+    .cart-items-item {
+        font-size: 14px;
+        margin: 15px 0;
+        grid-template-columns: 1fr 1.5fr 1fr 1fr 1fr 0.5fr;
+    }
+    
+    .cart-items-item img {
+        width: 45px;
+    }
+    
+    .cart-total button {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .cart-promocode-input button {
+        width: 120px;
+        padding: 10px;
+    }
+}
+.cross{
+    cursor: pointer;
+}
